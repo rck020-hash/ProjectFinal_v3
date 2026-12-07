@@ -11,7 +11,7 @@ import pickle
 st.set_page_config(page_title="Loan Default ML Predictor", layout="centered")
 
 # --- Open the file and load the model ---
-file_to_load = 'model.pkl'
+file_to_load = 'model(1).pkl'
 with open(file_to_load, 'rb') as file:
     loaded_model = pickle.load(file)
 

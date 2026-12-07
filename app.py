@@ -30,7 +30,7 @@ to identify the optimal risk threshold for maximizing organizational profitabili
 @st.cache_resource
 def load_model_package():
     try:
-        with open("model.pkl", "rb") as f:
+        with open("model(1).pkl", "rb") as f:
             package = pickle.load(f)
         return package
     except FileNotFoundError:
